@@ -2,9 +2,9 @@
 Contributors: echocall
 Tags: chat, chatbot, live chat, ai, customer service
 Requires at least: 6.8
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 2.0.0
+Stable tag: 2.0.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -68,6 +68,10 @@ Privacy policy: https://echocall.de/privacy-policy
 
 == Changelog ==
 
+= 2.0.1 =
+* When chatbots cannot be loaded because of the account, the settings page says why: the trial or the package ended, and on which day. Pay as you go is named as a way out.
+* Tested up to WordPress 7.2.
+
 = 2.0.0 =
 * Connect with an API key and pick the chatbot from the list of your account. The key is not saved.
 * The shortcode and the Elementor widget show only chatbots from that list.
@@ -81,6 +85,9 @@ Privacy policy: https://echocall.de/privacy-policy
 * First version.
 
 == Upgrade Notice ==
+
+= 2.0.1 =
+Clearer message when the EchoCall account has no trial, package or pay as you go. Nothing to set up.
 
 = 2.0.0 =
 Load your chatbots once under Settings, EchoCall Chat. A chatbot ID set in version 1 keeps working until you change it.

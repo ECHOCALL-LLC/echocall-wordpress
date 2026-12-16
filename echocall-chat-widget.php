@@ -3,7 +3,7 @@
  * Plugin Name:       EchoCall Chat Widget
  * Plugin URI:        https://github.com/ECHOCALL-LLC/echocall-wordpress
  * Description:       Adds your EchoCall chatbot to your website. Connect once with an API key and pick the chatbot from your own list.
- * Version:           2.0.0
+ * Version:           2.0.1
  * Requires at least: 6.8
  * Requires PHP:      7.4
  * Author:            EchoCall
@@ -19,7 +19,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'ECHOCALL_CHAT_VERSION', '2.0.0' );
+define( 'ECHOCALL_CHAT_VERSION', '2.0.1' );
 define( 'ECHOCALL_CHAT_FILE', __FILE__ );
 define( 'ECHOCALL_CHAT_DIR', plugin_dir_path( __FILE__ ) );
 define( 'ECHOCALL_CHAT_URL', plugin_dir_url( __FILE__ ) );
