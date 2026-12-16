@@ -1,17 +1,22 @@
 <?php
-// Translations of EchoCall Chat Widget 2.0.0 (fr_FR).
+// Translations of EchoCall Chat Widget 2.0.1 (fr_FR).
 return array (
   'domain' => 'echocall-chat-widget',
   'plural-forms' => 'nplurals=2; plural=(n > 1);',
   'language' => 'fr_FR',
-  'project-id-version' => 'EchoCall Chat Widget 2.0.0',
+  'project-id-version' => 'EchoCall Chat Widget 2.0.1',
   'messages' => 
   array (
     'This does not look like an EchoCall API key. Copy the whole key from the Developer Portal, it starts with eck_.' => 'Cela ne ressemble pas à une clé API EchoCall. Copiez la clé complète depuis le Portail Développeur, elle commence par eck_.',
     'EchoCall could not be reached. Check that this server may open https connections and try again.' => 'EchoCall est injoignable. Vérifiez que ce serveur peut ouvrir des connexions https et réessayez.',
     'EchoCall sent an answer the plugin does not understand. Try again later.' => 'EchoCall a envoyé une réponse que l’extension ne comprend pas. Réessayez plus tard.',
     'EchoCall did not accept this key. It may be incomplete, deleted or expired. Create a new key in the Developer Portal.' => 'EchoCall n’a pas accepté cette clé. Elle est peut-être incomplète, supprimée ou expirée. Créez une nouvelle clé dans le Portail Développeur.',
-    'Your EchoCall account has no active package. Choose a package in your dashboard, the trial counts as well.' => 'Votre compte EchoCall n’a pas de forfait actif. Choisissez un forfait dans votre tableau de bord, la période d’essai compte aussi.',
+    'Your EchoCall trial ended on %s.' => 'Votre période d’essai EchoCall a pris fin le %s.',
+    'Your EchoCall trial has ended.' => 'Votre période d’essai EchoCall a pris fin.',
+    'Your EchoCall package ended on %s.' => 'Votre forfait EchoCall a pris fin le %s.',
+    'Your EchoCall package has ended.' => 'Votre forfait EchoCall a pris fin.',
+    'Your EchoCall account has neither pay as you go nor a package.' => 'Votre compte EchoCall n’a ni Pay as you go ni forfait.',
+    'Start pay as you go or choose a package under Billing in your EchoCall dashboard, then load the chatbots again.' => 'Démarrez Pay as you go ou choisissez un forfait sous Facturation dans votre tableau de bord EchoCall, puis rechargez les chatbots.',
     'This key only works from certain IP addresses. Allow the address of this web server for the key, or use a key without that limit.' => 'Cette clé ne fonctionne que depuis certaines adresses IP. Autorisez l’adresse de ce serveur web pour la clé ou utilisez une clé sans cette limite.',
     'This key only works for certain domains. Add %s to the key, or use a key without that limit.' => 'Cette clé ne fonctionne que pour certains domaines. Ajoutez %s à la clé ou utilisez une clé sans cette limite.',
     'This key may not read chatbots. Use a key of the account that owns the chatbots.' => 'Cette clé ne peut pas lire les chatbots. Utilisez une clé du compte auquel appartiennent les chatbots.',

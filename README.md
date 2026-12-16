@@ -16,7 +16,7 @@ Shows the chatbot you built in [EchoCall](https://echocall.de) on your WordPress
 4. In WordPress, open Settings, EchoCall Chat, paste the key and press Load chatbots.
 5. Choose your chatbot and save. The chat now appears on your website.
 
-An EchoCall account with an active package is needed. The trial counts. If your chatbot only allows certain websites, add the domain of your WordPress site to it in the EchoCall dashboard.
+An EchoCall account with pay as you go, a package or a running trial is needed. If your chatbot only allows certain websites, add the domain of your WordPress site to it in the EchoCall dashboard.
 
 To update, upload the ZIP of the newer release the same way. WordPress asks whether to replace the installed version.
 

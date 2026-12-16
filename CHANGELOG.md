@@ -2,6 +2,12 @@
 
 All notable changes to the EchoCall Chat Widget are listed here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the plugin uses [Semantic Versioning](https://semver.org/).
 
+## [Unreleased]
+
+### Changed
+
+- When the account may not load chatbots, the settings page says why: the trial or the package ended, on which day, or the account has neither pay as you go nor a package. It no longer says that the trial counts after it has ended, and it names pay as you go as a way out.
+
 ## [2.0.0] - 2026-11-24
 
 ### Added

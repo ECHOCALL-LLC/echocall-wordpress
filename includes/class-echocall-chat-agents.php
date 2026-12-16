@@ -230,10 +230,8 @@ class EchoCall_Chat_Agents {
 			);
 		}
 		if ( 403 === $status && 'no_active_subscription' === $code ) {
-			return new WP_Error(
-				'echocall_no_plan',
-				__( 'Your EchoCall account has no active package. Choose a package in your dashboard, the trial counts as well.', 'echocall-chat-widget' )
-			);
+			$details = isset( $body['error']['details'] ) && is_array( $body['error']['details'] ) ? $body['error']['details'] : array();
+			return new WP_Error( 'echocall_no_plan', self::plan_message( $details ) );
 		}
 		if ( 403 === $status && 'ip_not_allowed' === $code ) {
 			return new WP_Error(
@@ -271,5 +269,37 @@ class EchoCall_Chat_Agents {
 				$status
 			)
 		);
+	}
+
+	/**
+	 * Says why the account may not load chatbots and what helps. EchoCall names
+	 * the reason (trial_ended, plan_ended or no_plan) and the day it ended.
+	 *
+	 * @param array $details The details of the API error.
+	 * @return string
+	 */
+	private static function plan_message( array $details ) {
+		$reason = isset( $details['reason'] ) && is_string( $details['reason'] ) ? $details['reason'] : '';
+		$ended  = '';
+		if ( isset( $details['endedAt'] ) && is_string( $details['endedAt'] ) && preg_match( '/^\d{4}-\d{2}-\d{2}$/', $details['endedAt'] ) ) {
+			// Noon UTC keeps the day the same in every time zone of the site.
+			$ended = date_i18n( (string) get_option( 'date_format' ), (int) strtotime( $details['endedAt'] . ' 12:00:00 UTC' ) );
+		}
+
+		if ( 'trial_ended' === $reason && '' !== $ended ) {
+			/* translators: %s: the day the trial ended, in the date format of the site */
+			$lead = sprintf( __( 'Your EchoCall trial ended on %s.', 'echocall-chat-widget' ), $ended );
+		} elseif ( 'trial_ended' === $reason ) {
+			$lead = __( 'Your EchoCall trial has ended.', 'echocall-chat-widget' );
+		} elseif ( 'plan_ended' === $reason && '' !== $ended ) {
+			/* translators: %s: the day the package ended, in the date format of the site */
+			$lead = sprintf( __( 'Your EchoCall package ended on %s.', 'echocall-chat-widget' ), $ended );
+		} elseif ( 'plan_ended' === $reason ) {
+			$lead = __( 'Your EchoCall package has ended.', 'echocall-chat-widget' );
+		} else {
+			$lead = __( 'Your EchoCall account has neither pay as you go nor a package.', 'echocall-chat-widget' );
+		}
+
+		return $lead . ' ' . __( 'Start pay as you go or choose a package under Billing in your EchoCall dashboard, then load the chatbots again.', 'echocall-chat-widget' );
 	}
 }

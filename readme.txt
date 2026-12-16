@@ -23,7 +23,7 @@ EchoCall Chat Widget shows the chatbot you built in EchoCall on your WordPress s
 
 The source code is open under GPL-2.0-or-later: https://github.com/ECHOCALL-LLC/echocall-wordpress
 
-An EchoCall account with an active package is needed. The trial counts.
+An EchoCall account with pay as you go, a package or a running trial is needed.
 
 == Installation ==
 
